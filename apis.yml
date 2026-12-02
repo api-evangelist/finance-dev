@@ -1,0 +1,27 @@
+aid: finance-dev
+name: Aries API (finance.dev)
+description: 'Aries API (finance.dev) is a company surfaced via the API Evangelist harvest backlog (source:
+  new-submission) and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/finance-dev/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-02'
+modified: '2026-12-02'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://finance.dev
+- type: Documentation
+  url: https://finance.dev/api-reference
+x-submission-notes: Aries brokerage API (Aries Financial, US broker-dealer)
+x-submission-probe: ROOT 200 148917B; NONSENSE 404 121510B; DOCS 200 185446B
